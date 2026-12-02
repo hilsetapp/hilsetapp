@@ -24,6 +24,10 @@ Open-source projects for games, desktop workflows, and web development.
 
 - **[Depthline](https://github.com/hilsetapp/cross-exchange-slippage)** - browser-only spot liquidity and slippage workbench. Search USDT markets, compare visible order books and model fee-adjusted execution. [Live demo](https://hilsetapp.github.io/cross-exchange-slippage/).
 
+## Web graphics
+
+- **[Drawlens](https://github.com/hilsetapp/drawlens)** - in-page Three.js inspector. Select meshes, inspect draw counts, and tune standard materials or shader uniforms.
+
 ## Tools
 
 - **[Bugpack Local](https://github.com/hilsetapp/bugpack-local)** - local browser bug capture with a 30-second screen buffer, browser events, a reviewable `.bugpack` export, and a local MCP reader.
