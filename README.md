@@ -30,6 +30,7 @@ Open-source projects for games, desktop workflows, and web development.
 
 ## Tools
 
+- **[Fielddraft](https://github.com/hilsetapp/fielddraft)** - portable offline writing desk for Markdown chapters. Open a folder on a USB drive, write with autosave, keep snapshots, and export one manuscript. Windows app.
 - **[Bugpack Local](https://github.com/hilsetapp/bugpack-local)** - local browser bug capture with a 30-second screen buffer, browser events, a reviewable `.bugpack` export, and a local MCP reader.
 - **[Before You Run It](https://github.com/hilsetapp/before-you-run-it)** - reviews PowerShell, Bash, Windows batch files, and `package.json` before launch. Local text checks with matching lines, not a safety verdict. [Open](https://hilsetapp.github.io/before-you-run-it/). [Русский](https://github.com/hilsetapp/before-you-run-it/blob/main/README.ru.md).
 - **[Repo Reel](https://hilsetapp.github.io/repo-reel/)** - turns a public GitHub repository into a short video with README details, code, stars, and recent commits. [Source](https://github.com/hilsetapp/repo-reel).
